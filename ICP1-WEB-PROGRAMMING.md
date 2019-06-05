@@ -23,3 +23,10 @@
 ![](https://github.com/navyaramyasirisha/Web-Cloud-Mobile-programming/blob/master/ICP1/Documentation/2019-06-04%20(8).png)
 
 ![](https://github.com/navyaramyasirisha/Web-Cloud-Mobile-programming/blob/master/ICP1/Documentation/2019-06-04%20(9).png)
+
+## css page
+
+Displaying the notifications icon, image and recently opened tabs below google.
+
+![](https://github.com/navyaramyasirisha/Web-Cloud-Mobile-programming/blob/master/ICP1/Documentation/2019-06-04%20(19).png)
+
